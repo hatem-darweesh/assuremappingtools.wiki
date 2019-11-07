@@ -1,7 +1,11 @@
-# How to Use ASSURE Tools on Ubuntu 18.04
+# How to Use ASSURE Tools with Ubuntu 18.04
+This is a temporary fix. more reliable fix is work in progress. 
+
 ## Install Prerequisites: 
 > sudo apt-get install libglew
+
 > sudo apt-get install libpcl-*
+
 > sudo apt-get install libboost-all-dev
 
 ## Link Library Versions
@@ -21,5 +25,3 @@ Linking new version to old version names is required:
 > sudo ln -s /usr/lib/x86_64-linux-gnu/libpcl_filters.so.1.8 /usr/lib/x86_64-linux-gnu/libpcl_filters.so.1.7
 
 > sudo ln -s /usr/lib/x86_64-linux-gnu/libboost_system.so /usr/lib/x86_64-linux-gnu/libboost_system.so.1.58.0
-
-This is a temporary fix. more reliable fix is work in progress. 
